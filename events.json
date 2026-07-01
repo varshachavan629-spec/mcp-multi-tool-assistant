@@ -1,0 +1,194 @@
+[
+    {
+        "title": "Project Review",
+        "date": "2026-07-02",
+        "time": "16:30",
+        "description": ""
+    },
+    {
+        "title": "Client Call",
+        "date": "2026-07-03",
+        "time": "11:15",
+        "description": ""
+    },
+    {
+        "title": "Gym",
+        "date": "2026-07-01",
+        "time": "18:45",
+        "description": ""
+    },
+    {
+        "title": "Late-night deployment",
+        "date": "2026-07-03",
+        "time": "23:30",
+        "description": ""
+    },
+    {
+        "title": "Team Standup",
+        "date": "2026-07-02",
+        "time": "09:30",
+        "description": "Daily project standup"
+    },
+    {
+        "title": "Client Meeting",
+        "date": "2026-07-02",
+        "time": "14:00",
+        "description": "Discuss project requirements"
+    },
+    {
+        "title": "Meeting",
+        "date": "2026-07-02",
+        "time": "18:30",
+        "description": ""
+    },
+    {
+        "title": "Morning Workout",
+        "date": "2026-07-02",
+        "time": "06:30",
+        "description": "30 minutes of cardio followed by stretching and light strength training to stay healthy and improve focus."
+    },
+    {
+        "title": "Aptitude Practice",
+        "date": "2026-07-02",
+        "time": "08:00",
+        "description": "Practice quantitative aptitude, logical reasoning, and verbal ability questions for placement tests."
+    },
+    {
+        "title": "Solve DSA Problems",
+        "date": "2026-07-02",
+        "time": "10:00",
+        "description": "Solve 5 LeetCode problems focusing on arrays, strings, binary search, and dynamic programming."
+    },
+    {
+        "title": "Python Revision",
+        "date": "2026-07-02",
+        "time": "11:30",
+        "description": "Revise OOP concepts, decorators, generators, exception handling, and file operations in Python."
+    },
+    {
+        "title": "Lunch Break",
+        "date": "2026-07-02",
+        "time": "13:00",
+        "description": "Take a healthy lunch and relax before the afternoon study sessions."
+    },
+    {
+        "title": "Study AI and Prompt Engineering",
+        "date": "2026-07-02",
+        "time": "14:00",
+        "description": "Learn transformer architecture, attention mechanisms, prompt engineering techniques, and LLM concepts."
+    },
+    {
+        "title": "Work on MCP Calendar Server",
+        "date": "2026-07-02",
+        "time": "16:00",
+        "description": "Improve the Calendar MCP server by adding validation, error handling, and testing all calendar tools."
+    },
+    {
+        "title": "Update Resume",
+        "date": "2026-07-02",
+        "time": "17:30",
+        "description": "Add MCP projects, AI skills, GitHub links, and improve project descriptions for interviews."
+    },
+    {
+        "title": "Mock Interview Practice",
+        "date": "2026-07-02",
+        "time": "19:00",
+        "description": "Practice technical interview questions on Python, SQL, OOP, AI, and explain personal projects confidently."
+    },
+    {
+        "title": "Revision and Notes",
+        "date": "2026-07-02",
+        "time": "20:30",
+        "description": "Review all topics studied today, prepare concise notes, and revise interview questions."
+    },
+    {
+        "title": "Plan Tomorrow's Tasks",
+        "date": "2026-07-02",
+        "time": "21:30",
+        "description": "Create a priority list for the next day, including DSA, AI concepts, project work, and interview preparation."
+    },
+    {
+        "title": "Sleep",
+        "date": "2026-07-02",
+        "time": "22:30",
+        "description": "Get at least 8 hours of sleep to stay refreshed and maintain productivity during placement preparation."
+    },
+    {
+        "title": "Lunch with team",
+        "date": "2026-07-01",
+        "time": "13:00",
+        "description": ""
+    },
+    {
+        "title": "Morning Workout",
+        "date": "2026-07-02",
+        "time": "06:30",
+        "description": "30 minutes of cardio followed by stretching and light strength training to stay healthy and improve focus."
+    },
+    {
+        "title": "Aptitude Practice",
+        "date": "2026-07-02",
+        "time": "08:00",
+        "description": "Practice quantitative aptitude, logical reasoning, and verbal ability questions for placement tests."
+    },
+    {
+        "title": "Solve DSA Problems",
+        "date": "2026-07-02",
+        "time": "10:00",
+        "description": "Solve 5 LeetCode problems focusing on arrays, strings, binary search, and dynamic programming."
+    },
+    {
+        "title": "Python Revision",
+        "date": "2026-07-02",
+        "time": "11:30",
+        "description": "Revise OOP concepts, decorators, generators, exception handling, and file operations in Python."
+    },
+    {
+        "title": "Lunch Break",
+        "date": "2026-07-02",
+        "time": "13:00",
+        "description": "Take a healthy lunch and relax before the afternoon study sessions."
+    },
+    {
+        "title": "Study AI and Prompt Engineering",
+        "date": "2026-07-02",
+        "time": "14:00",
+        "description": "Learn transformer architecture, attention mechanisms, prompt engineering techniques, and LLM concepts."
+    },
+    {
+        "title": "Work on MCP Calendar Server",
+        "date": "2026-07-02",
+        "time": "16:00",
+        "description": "Improve the Calendar MCP server by adding validation, error handling, and testing all calendar tools."
+    },
+    {
+        "title": "Update Resume",
+        "date": "2026-07-02",
+        "time": "17:30",
+        "description": "Add MCP projects, AI skills, GitHub links, and improve project descriptions for interviews."
+    },
+    {
+        "title": "Mock Interview Practice",
+        "date": "2026-07-02",
+        "time": "19:00",
+        "description": "Practice technical interview questions on Python, SQL, OOP, AI, and explain personal projects confidently."
+    },
+    {
+        "title": "Revision and Notes",
+        "date": "2026-07-02",
+        "time": "20:30",
+        "description": "Review all topics studied today, prepare concise notes, and revise interview questions."
+    },
+    {
+        "title": "Plan Tomorrow's Tasks",
+        "date": "2026-07-02",
+        "time": "21:30",
+        "description": "Create a priority list for the next day, including DSA, AI concepts, project work, and interview preparation."
+    },
+    {
+        "title": "Sleep",
+        "date": "2026-07-02",
+        "time": "22:30",
+        "description": "Get at least 8 hours of sleep to stay refreshed and maintain productivity during placement preparation."
+    }
+]
