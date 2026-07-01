@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 MCP Multi-Tool Assistant
 
 A Model Context Protocol (MCP) based multi-tool assistant that integrates multiple local tools such as Weather, Calendar, and Calculator, using Claude Desktop as the MCP client.
